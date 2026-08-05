@@ -1,6 +1,6 @@
-# SpeciesCarbonR News
+# GemirTools News
 
-## SpeciesCarbonR 1.0
+## GemirTools 1.0
 
 ### 🆕 Novas Funcionalidades
 
@@ -20,7 +20,7 @@
 - 🌳 Espécies Nativas (Castanha-do-Brasil, Jequitibá, Cedro, etc.)
 - 🌱 Arbustos e Plantas Não Madeiráveis
 
-#### Best Equations All Functions (`best_equations_all_functions.R`)
+#### Best Equations From Compendio (`best_equations_from_compendio.R`)
 - ✅ **Compilação completa de equações de biomassa** para florestas brasileiras
 - ✅ Todas as funções adaptadas para cálculo de carbono
 - ✅ Parâmetros padronizados e variáveis não utilizadas removidas
@@ -63,7 +63,7 @@
 
 ---
 
-## SpeciesCarbonR 1.0
+## GemirTools 1.0
 
 ### 🎯 Primeira Versão Lançada
 

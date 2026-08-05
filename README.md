@@ -4,7 +4,7 @@
 
 ## 📋 Visão Geral
 
-**SpeciesCarbonR** é um pacote R desenvolvido para facilitara estimativa de **carbono acima do solo (AGB - Above Ground Biomass)** em plantas e árvores de diferentes espécies, biomas e ecossistemas brasileiros. As funções utilizam **equações alométricas** baseadas em pesquisas científicas consolidadas para converter medidas dendrométricas simples (como DAP - Diâmetro à Altura do Peito) em estimativas de carbono sequestrado.
+**GemirTools** é um pacote R desenvolvido para facilitar a estimativa de **carbono acima do solo (AGB - Above Ground Biomass)** em plantas e árvores de diferentes espécies, biomas e ecossistemas brasileiros. As funções utilizam **equações alométricas** baseadas em pesquisas científicas consolidadas para converter medidas dendrométricas simples (como DAP - Diâmetro à Altura do Peito) em estimativas de carbono sequestrado.
 
 ### ✨ Principais Características
 
@@ -20,7 +20,7 @@
 
 ```r
 library("devtools")
-install_github("Matheusbp/SpeciesCarbonR")
+install_github("Matheusbp/GemirTools")
 ```
 
 ---
@@ -170,7 +170,7 @@ anadenanthera_colubrina_vell_brenan_pantanal(dap, porc_C = 0.47)
 ### Exemplo 1: Calcular carbono em uma árvore de eucalipto
 
 ```r
-library(speciescarbonr)
+library(gemirtools)
 
 # Árvore com DAP = 30 cm e altura = 25 m
 carbono_eucalipto <- eucalipto_carbon(dap = 30, altura = 25, porc_C = 0.47)
@@ -263,7 +263,7 @@ Cada função contém referências específicas em seu código-fonte.
 
 ## 🛠️ Funções Adicionais
 
-### `best_equations_all_functions.R`
+### `best_equations_from_compendio.R`
 
 Compêndio completo de equações de biomassa para florestas brasileiras, também adaptadas para cálculo de carbono.
 

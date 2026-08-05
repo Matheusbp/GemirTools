@@ -1,2 +1,2 @@
 library("testthat")
-test_check("speciescarbonr")
+test_check("gemirtools")
