@@ -1,4 +1,4 @@
-# SpeciesCarbonR  <img src="man/figures/logo.png" align="right" alt="" width="250" />
+# GemirTools  <img src="man/figures/logo.png" align="right" alt="" width="250" />
 
 > **Ferramentas úteis + Equações de Carbono para estimativa de biomassa em diferentes ecossistemas brasileiros**
 
